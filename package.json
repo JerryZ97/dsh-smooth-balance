@@ -2,7 +2,7 @@
   "name": "dsh-smooth-balance",
   "version": "1.0.1",
   "private": true,
-  "description": "Write the signed-in DeepSeek account balance to a local JSON file for Smooth.",
+  "description": "把已登录的 DeepSeek 账户余额写入本地 JSON，供 Smooth 任务栏显示 / Write the signed-in DeepSeek account balance to a local JSON file for Smooth.",
   "license": "MIT",
   "author": "JerryZ97",
   "repository": {
