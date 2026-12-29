@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek 余额推送到 Smooth",
+    "description": "把当前登录的 DeepSeek 账户充值余额与赠金余额写入本地 JSON，供 Smooth 在设置 → AI limits → Something else 中读取。启动后刷新一次，活跃时每 30 分钟、空闲时每 60 分钟刷新；查询不调用模型、不消耗模型 token。刷新失败时保留上次成功快照；关闭插件后停止更新，但已生成的文件保留。"
+  }
+}
