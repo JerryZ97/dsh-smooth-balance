@@ -1,0 +1,9 @@
+- insert:
+    - id: smooth-balance
+      name: dsh-smooth-balance
+      config:
+        intervalMinutes: 30
+        idleAfterMinutes: 15
+        idleIntervalMinutes: 60
+        retryMinutes: 5
+        startupDelaySeconds: 3
