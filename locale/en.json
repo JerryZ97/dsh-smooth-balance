@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek balance for Smooth",
+    "description": "Publishes the signed-in DeepSeek account's recharge and bonus wallet balances to a local JSON file that Smooth can read under Settings → AI limits → Something else. Refreshes after startup, then every 30 minutes while active and every 60 minutes when idle; balance queries never call a model or consume model tokens. Keeps the last good snapshot when a refresh fails; turning the plugin off stops updates but leaves the file."
+  }
+}
